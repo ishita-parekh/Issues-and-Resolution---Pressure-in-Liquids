@@ -14,7 +14,7 @@ A description of why pressure gauges are not a measure of anything and they are 
 A description of why pressure in liquids can never be “Static & Dynamic Pressure” and there can never be a “total pressure component” that equates to “Static + Dynamic Pressure”.
 
 ### Issue 3: Hydrostatic Pressure = ρgh
-A description of why hydrostatic pressure is not a function of height and what does it depend on by explaining flow dynamics.
+A description of why hydrostatic pressure is not a function of height and what does it actually depend on by explaining flow dynamics.
 
 ### Issue 4: Absolute Pressure = Gauge Pressure + Atmospheric Pressure
 A description of how “Gauge Pressure” is not relative to “Atmospheric Pressure” and why the relation of “Gauge, Atmospheric, & Absolute Pressure” does not hold true. 
